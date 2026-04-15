@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>User Dashboard</h1>
+
+    <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search users...">
+        <button id="loadBtn">Load Users</button>
+        <button id="refreshBtn" class="hidden">Refresh</button> 
+    </div>
+
+    <div id="loading" class="hidden">Loading...</div>
+    <div id="error" class="hidden"></div>
+    <div id="usersContainer"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>

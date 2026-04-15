@@ -1,0 +1,12 @@
+1. What does `await` do? Why do we need it?
+2. What happens if the API is down? How does our code handle that?
+3. What's the difference between `try` and `catch`?
+
+Answer:
+
+1. Basically, await tells your code, "Yo, wait lng. Wait for this task to finish before moving to the next line."
+
+2. if this happens it will catch runs and will show an error message
+
+3. Try - allows you to define a block of code to be tested for errors while it is being executed
+    Catching - allows you to define a block of code to be executed, if an error occurs in the try block.
